@@ -1,0 +1,32 @@
+# Maven build output
+/target/
+
+# Local tooling (bundled Maven, etc.)
+/.tools/
+
+# VS Code workspace settings
+/.vscode/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Logs
+*.log
+
+# Compiled bytecode (usually already under /target)
+*.class
